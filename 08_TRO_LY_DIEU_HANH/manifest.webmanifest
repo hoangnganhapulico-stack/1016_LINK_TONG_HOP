@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Trợ Lý Điều Hành Store 1016",
+  "short_name": "Trợ Lý 1016",
+  "description": "Kohnan Store 1016 - ca, công việc, doanh số, kho, công cụ trong một app",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f5fb",
+  "theme_color": "#0039a6",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
