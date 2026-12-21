@@ -1,0 +1,83 @@
+/* KHUNG APP điện thoại - phong cách Kohnan (xanh #0039a6, đỏ #e8082c, nền sáng, Be Vietnam Pro). Máy tính (>760px) không đổi. */
+.appbar,.appnav,.appmore,.apptabs{display:none}
+@media(max-width:760px){
+  html{-webkit-tap-highlight-color:transparent}
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px));overscroll-behavior-y:none}
+  body.sheet-on{overflow:hidden}body.sheet-on .kt-fab{display:none!important}
+  .hero,.nav{display:none!important}
+  main.wrap{padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:max(12px,env(safe-area-inset-right,0px))}
+  input,select,textarea{font-size:16px!important}
+  button,.btn,.appnav,.apptabs,.tcard{-webkit-user-select:none;user-select:none;touch-action:manipulation}
+
+  /* thanh tiêu đề trên */
+  .appbar{display:grid;grid-template-columns:88px 1fr 44px 44px;align-items:center;position:sticky;top:0;z-index:40;background:var(--navy);color:#fff;
+    padding:env(safe-area-inset-top,0px) 6px 0;height:calc(54px + env(safe-area-inset-top,0px));box-shadow:0 2px 6px rgba(0,30,90,.18)}
+  .appbar button,.appbar a{display:grid;place-items:center;width:42px;height:42px;border:0;background:none;color:#fff;border-radius:50%;cursor:pointer;padding:0}
+  .appbar button:active,.appbar a:active{background:rgba(255,255,255,.18)}
+  .appbar svg{width:24px;height:24px}
+  .appbar .ab-logo{display:none;background:#fff;border-radius:6px;padding:4px 7px;width:auto;height:auto;justify-self:start;margin-left:4px}.appbar .ab-logo img{height:17px;width:auto;display:block}
+  body.ab-root .appbar .ab-back{display:none}body.ab-root .appbar .ab-logo{display:flex}
+  #abTitle{text-align:center;font-size:18px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.01em}
+
+  /* Kotan hỏi đáp: nằm trên thanh dưới */
+  .kt-fab{bottom:calc(74px + env(safe-area-inset-bottom,0px))!important;right:12px!important}
+  .kt-fab .kt-av{width:58px!important;height:58px!important}.kt-fab .kt-say{margin-bottom:26px!important;font-size:12px!important;padding:6px 10px!important}
+  .kt-panel{z-index:61}
+  .toast{bottom:calc(80px + env(safe-area-inset-bottom,0px))!important}
+
+  /* thanh 5 nút dưới */
+  .appnav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:55;background:#fff;border-top:1px solid var(--card-line);
+    padding:4px max(4px,env(safe-area-inset-right,0px)) calc(4px + env(safe-area-inset-bottom,0px)) max(4px,env(safe-area-inset-left,0px));box-shadow:0 -2px 10px rgba(0,40,120,.07)}
+  .appnav button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 0 3px;color:#6b7686;font:600 11px 'Be Vietnam Pro',system-ui,sans-serif;cursor:pointer;position:relative}
+  .appnav svg{width:25px;height:25px}
+  .appnav button.on{color:var(--navy);font-weight:800}
+  .appnav button.on::before{content:"";position:absolute;top:-4px;left:28%;right:28%;height:3px;border-radius:0 0 3px 3px;background:var(--kred)}
+  .appnav button.on svg{transform:translateY(-1px)}
+
+  /* bảng "Thêm" trượt từ dưới */
+  .appmore{display:block;position:fixed;inset:0;z-index:50;pointer-events:none}
+  .appmore .am-bg{position:absolute;inset:0;background:rgba(10,25,55,.42);opacity:0;transition:opacity .2s}
+  .appmore .am-sheet{position:absolute;left:0;right:0;bottom:0;background:var(--bg);border-radius:20px 20px 0 0;padding:8px 14px calc(78px + env(safe-area-inset-bottom,0px));transform:translateY(105%);transition:transform .25s cubic-bezier(.2,.8,.2,1);max-height:85vh;overflow:auto}
+  .appmore.on{pointer-events:auto}.appmore.on .am-bg{opacity:1}.appmore.on .am-sheet{transform:none}
+  .am-grip{width:42px;height:5px;border-radius:9px;background:#c9d3e3;margin:0 auto 10px}
+  .am-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}.am-head img{width:58px;height:auto}
+  .am-head b{display:block;color:var(--navy);font-size:17px;font-weight:800;line-height:1.25}.am-head span{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--kred);text-transform:uppercase}
+  .am-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .am-grid button,.am-grid a{display:flex;align-items:center;gap:10px;min-height:62px;background:#fff;border:1px solid var(--card-line);border-top:3px solid var(--navy);border-radius:14px;padding:10px 12px;
+    color:var(--navy);font:700 14px/1.3 'Be Vietnam Pro',system-ui,sans-serif;text-align:left;text-decoration:none;cursor:pointer;box-shadow:0 1px 3px rgba(0,40,120,.05)}
+  .am-grid svg{width:24px;height:24px;flex:none;color:var(--kred)}
+  .am-grid .on{background:var(--navy);color:#fff;border-color:var(--navy)}.am-grid .on svg{color:#fff}
+  .am-grid button:active,.am-grid a:active{transform:scale(.97)}
+
+  /* chuyển màn mượt */
+  section.mod.on{animation:appIn .2s ease-out}
+  @keyframes appIn{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+  .toolbar{padding-top:10px}
+  section.mod{padding-top:14px}
+  .sec-head h2{font-size:21px}
+
+  /* Công cụ: tab nhóm ngang + lưới ô 2 cột */
+  #m-tools .gchips,#m-tools>.lead{display:none}
+  #m-tools .tools-bar{position:static;padding:4px 0 0;margin:0}#m-tools .tools-bar input[type=search]{min-width:0;max-width:none;width:100%;border-radius:12px;padding:11px 14px;background:#fff}
+  .apptabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;position:sticky;top:calc(54px + env(safe-area-inset-top,0px));z-index:30;background:var(--bg);
+    margin:8px -12px 4px;padding:8px 12px;border-bottom:1px solid var(--card-line)}
+  .apptabs::-webkit-scrollbar{display:none}
+  .apptabs button{flex:none;border:1px solid var(--card-line);background:#fff;color:var(--ink2);font:700 13.5px 'Be Vietnam Pro',system-ui,sans-serif;padding:8px 14px;border-radius:999px;cursor:pointer;white-space:nowrap}
+  .apptabs button.on{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:inset 0 -3px 0 var(--kred)}
+  #m-tools:not(.tg-search) .tgroup{display:none}#m-tools:not(.tg-search) .tgroup.tg-on{display:block;animation:appIn .18s ease-out}
+  #m-tools.tg-search .apptabs{display:none}
+  #m-tools .tgroup{margin-top:10px}#m-tools:not(.tg-search) .tgroup>h3{display:none}
+  #m-tools .tgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  #m-tools .tcard{position:relative;min-height:104px;border-radius:16px;padding:12px 12px 12px;border:1px solid var(--card-line);border-top:4px solid var(--navy);box-shadow:0 1px 3px rgba(0,40,120,.06);cursor:pointer;gap:4px;justify-content:flex-start}
+  #m-tools .tcard:active{transform:scale(.97);background:var(--blue-soft)}
+  #m-tools .tc-top{flex-direction:row-reverse;justify-content:flex-end;gap:4px}
+  #m-tools .tc-top b{font-size:14px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  #m-tools .pin{font-size:20px;margin:-2px 0 0 -2px;padding:0 2px}
+  #m-tools .tcard>.small.muted{font-size:11.5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  #m-tools .tc-bot{display:none}
+  #m-tools>p.small.muted{display:none}
+  body.at-tools .toolbar,body.at-src .toolbar,body.at-hist .toolbar{display:none}
+  #m-tools .empty{background:#fff;border-radius:14px;padding:18px;text-align:center}
+}
+/* đã cài thành app (mở từ màn hình chính) */
+.app-standalone body{min-height:100vh}
