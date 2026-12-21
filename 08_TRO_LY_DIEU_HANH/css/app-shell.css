@@ -1,5 +1,8 @@
 /* KHUNG APP điện thoại - phong cách Kohnan (xanh #0039a6, đỏ #e8082c, nền sáng, Be Vietnam Pro). Máy tính (>760px) không đổi. */
 .appbar,.appnav,.appmore,.apptabs{display:none}
+/* máy tính: nút Home luôn nằm đầu thanh menu, cuộn ngang vẫn thấy */
+.nav button.nav-home{display:flex;align-items:center;gap:6px;flex:none;position:sticky;left:0;z-index:1;opacity:1;background:var(--kred);color:#fff;font-size:14px;font-weight:700;padding:7px 14px;margin-right:4px}
+.nav button.nav-home svg{width:18px;height:18px}
 @media(max-width:760px){
   html{-webkit-tap-highlight-color:transparent}
   body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px));overscroll-behavior-y:none}
