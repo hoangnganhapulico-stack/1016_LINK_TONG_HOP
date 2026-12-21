@@ -1,8 +1,5 @@
 /* KHUNG APP điện thoại - phong cách Kohnan (xanh #0039a6, đỏ #e8082c, nền sáng, Be Vietnam Pro). Máy tính (>760px) không đổi. */
 .appbar,.appnav,.appmore,.apptabs{display:none}
-/* máy tính: nút Home luôn nằm đầu thanh menu, cuộn ngang vẫn thấy */
-.nav button.nav-home{display:flex;align-items:center;gap:6px;flex:none;position:sticky;left:0;z-index:1;opacity:1;background:var(--kred);color:#fff;font-size:14px;font-weight:700;padding:7px 14px;margin-right:4px}
-.nav button.nav-home svg{width:18px;height:18px}
 @media(max-width:760px){
   html{-webkit-tap-highlight-color:transparent}
   body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px));overscroll-behavior-y:none}
@@ -13,10 +10,11 @@
   button,.btn,.appnav,.apptabs,.tcard{-webkit-user-select:none;user-select:none;touch-action:manipulation}
 
   /* thanh tiêu đề trên */
-  .appbar{display:grid;grid-template-columns:88px 1fr 44px 44px;align-items:center;position:sticky;top:0;z-index:40;background:var(--navy);color:#fff;
+  .appbar{display:grid;grid-template-columns:88px 1fr 88px;align-items:center;position:sticky;top:0;z-index:40;background:var(--navy);color:#fff;
     padding:env(safe-area-inset-top,0px) 6px 0;height:calc(54px + env(safe-area-inset-top,0px));box-shadow:0 2px 6px rgba(0,30,90,.18)}
   .appbar button,.appbar a{display:grid;place-items:center;width:42px;height:42px;border:0;background:none;color:#fff;border-radius:50%;cursor:pointer;padding:0}
   .appbar button:active,.appbar a:active{background:rgba(255,255,255,.18)}
+  .appbar>a{justify-self:end}
   .appbar svg{width:24px;height:24px}
   .appbar .ab-logo{display:none;background:#fff;border-radius:6px;padding:4px 7px;width:auto;height:auto;justify-self:start;margin-left:4px}.appbar .ab-logo img{height:17px;width:auto;display:block}
   body.ab-root .appbar .ab-back{display:none}body.ab-root .appbar .ab-logo{display:flex}
